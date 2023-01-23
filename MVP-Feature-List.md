@@ -10,7 +10,7 @@ Five Star Seafood is a site where users can shop for a variety of products and l
 * Users can add items to their cart and submit an order
 * Users can view items in their cart
 * Users can update item quantities in their cart
-* Users can remove items from their cart as well as empty their cart
+* Users can remove items from their cart
 
 ## 3. Reviews (CRUD)
 * Users can make a review for a product
