@@ -36,7 +36,7 @@
 ### Update
 * I want to be able to update my car with new items as well as change item quantity
 ### DELETE
-* I want to be able to remove items from my cart as well as empty my cart
+* I want to be able to remove items from my cart
 ## Reviews
 ### Create
 * I want to be able to create a review for a product
