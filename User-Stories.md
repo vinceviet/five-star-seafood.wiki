@@ -28,3 +28,21 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying users within my filter radius.
       * So that I can easily log out to keep my information secure.
+## Orders
+### Create
+* I want to be able to create an order by adding items into my cart
+### Read
+* I want to be able to view what is currently in my cart
+### Update
+* I want to be able to update my car with new items as well as change item quantity
+### DELETE
+* I want to be able to remove items from my cart as well as empty my cart
+## Reviews
+### Create
+* I want to be able to create a review for a product
+### Read
+* I want to be able to view my review as well as other reviews for a product
+### Update
+* I want to be able to update my review
+### DELETE
+* I want to be able to delete my review
