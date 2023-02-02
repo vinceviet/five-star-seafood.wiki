@@ -46,3 +46,14 @@
 * I want to be able to update my review
 ### DELETE
 * I want to be able to delete my review
+
+## User Addresses
+### Create
+* I want to be able to create multiple address and set a primary address for quicker checkouts
+### Read
+* I want to be able to view all my saved addresses
+### Update
+* I want to be able to update my saved addresses
+### DELETE
+* I want to be able to delete an address
+ 
