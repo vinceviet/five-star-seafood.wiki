@@ -17,8 +17,14 @@ Five Star Seafood is a site where users can shop for a variety of products and l
 * Users can view their reviews as well as other reviews for a product
 * Users can update their review for a product
 * Users can delete their review for a product
- 
 
+## 4. User Addresses (CRUD)
+* Users can add multiple addresses to their account as well as set a primary address 
+* Users can view their saved addresses 
+* Users can update their addresses
+* Users can delete their addresses
+ 
+ 
 # Bonus Features
 ## 4. Search
 * Users can search for specific items by name, category, and price
