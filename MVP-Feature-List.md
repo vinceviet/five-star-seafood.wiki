@@ -28,5 +28,4 @@ Five Star Seafood is a site where users can shop for a variety of products and l
 # Bonus Features
 ## 4. Search
 * Users can search for specific items by name, category, and price
-## 5. Messaging
-* Users will be able to send questions about items via chat modal  
+## 5. Address Validation using Google API 
