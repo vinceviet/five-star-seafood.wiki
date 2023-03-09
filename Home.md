@@ -1,1 +1,3 @@
-Welcome to the five-star-seafood wiki!
+Welcome to the Five Star Seafood wiki!
+
+
